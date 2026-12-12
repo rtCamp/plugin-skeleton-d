@@ -1,6 +1,6 @@
 /** @type {import('stylelint').Config} */
 export default {
-	extends: '@wordpress/stylelint-config/scss',
+	extends: '@rtcamp/stylelint-config',
 	ignoreFiles: [
 		'**/*.js',
 		'**/*.json',
