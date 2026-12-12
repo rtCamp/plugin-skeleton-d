@@ -20,7 +20,7 @@ abstract class AbstractTaxonomy implements Registrable {
 	/**
 	 * Get slug of post type.
 	 *
-	 * @return lowercase-string&non-empty-string
+	 * @return lowercase-string&non-falsy-string
 	 */
 	abstract public static function get_slug(): string;
 
@@ -29,7 +29,7 @@ abstract class AbstractTaxonomy implements Registrable {
 	 *
 	 * These are usually the post types.
 	 *
-	 * @return list<lowercase-string&non-empty-string>
+	 * @return list<lowercase-string&non-falsy-string>
 	 */
 	abstract public static function get_object_types(): array;
 

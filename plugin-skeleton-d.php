@@ -18,8 +18,8 @@
  * Text Domain:       plugin-skeleton-d
  * Domain Path:       /languages
  * Requires PHP:      8.2
- * Requires at least: 7.1
- * Tested up to:      7.1
+ * Requires at least: 7.2
+ * Tested up to:      7.2
  */
 
 declare( strict_types = 1 );
