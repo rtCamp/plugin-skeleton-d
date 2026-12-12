@@ -10,7 +10,7 @@ declare( strict_types = 1 );
 namespace rtCamp\Plugin_Skeleton_D\Tests\Integration\Modules\Example;
 
 use PHPUnit\Framework\Attributes\CoversClass;
-use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\Abstract_Post_Type;
+use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\AbstractPostType;
 use rtCamp\Plugin_Skeleton_D\Modules\Example\Example_Post_Type;
 use rtCamp\Plugin_Skeleton_D\Modules\Example\Example_Taxonomy;
 use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
@@ -19,7 +19,7 @@ use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
  * Class - Example_Post_TypeTest
  */
 #[CoversClass( Example_Post_Type::class )]
-#[CoversClass( Abstract_Post_Type::class )]
+#[CoversClass( AbstractPostType::class )]
 class Example_Post_TypeTest extends TestCase {
 	/**
 	 * Test that register_hooks adds the init action for post type registration.

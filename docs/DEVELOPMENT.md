@@ -70,8 +70,9 @@ Code contributions, bug reports, and feature requests are welcome! The following
 │   # PHP source files (plugin-specific code).
 ├── inc/
 │   ├── Core/
-│   │   ├── Assets.php    # Registers scripts, styles, blocks.
-│   │   └── Templates.php # Template loader and helper functions.
+│   │   ├── Assets.php      # Registers scripts, styles, blocks.
+│   │   ├── PluginSetup.php # Activation, deactivation, textdomain.
+│   │   └── Templates.php   # Template loader and helper functions.
 │   │
 │   ├── Modules/
 │   │   ├── CLI/   # wp-cli command definitions.

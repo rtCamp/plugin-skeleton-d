@@ -9,12 +9,12 @@ declare( strict_types = 1 );
 
 namespace rtCamp\Plugin_Skeleton_D\Modules\Example;
 
-use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\Abstract_Taxonomy;
+use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\AbstractTaxonomy;
 
 /**
  * Class - Example_Taxonomy
  */
-final class Example_Taxonomy extends Abstract_Taxonomy {
+final class Example_Taxonomy extends AbstractTaxonomy {
 	/**
 	 * {@inheritDoc}
 	 */

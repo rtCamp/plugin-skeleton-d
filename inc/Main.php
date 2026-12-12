@@ -26,6 +26,7 @@ final class Main {
 	 */
 	private const CLASSES = [
 		Core\Assets::class,
+		Core\PluginSetup::class,
 		Core\Templates::class,
 		Modules\CLI::class,
 		Modules\Example::class,
@@ -52,33 +53,6 @@ final class Main {
 		// Load the plugin classes.
 		$this->load( self::CLASSES );
 
-		// Register activation and deactivation hooks.
-		register_activation_hook( PLUGIN_SKELETON_D_FILE, [ self::class, 'activate' ] );
-		register_deactivation_hook( PLUGIN_SKELETON_D_FILE, [ self::class, 'deactivate' ] );
-
 		// Do other stuff here like dep-checking, telemetry, etc.
-	}
-
-	/**
-	 * Runs on successful plugin activation.
-	 *
-	 * @internal description
-	 */
-	public static function activate(): void {
-		// For complicated stuff, you might want to use a Core\Activation class.
-
-		// For simple stuff, you can do it here.
-		update_option( 'plugin_skeleton_d_version', PLUGIN_SKELETON_D_VERSION );
-	}
-
-	/**
-	 * Runs on successful plugin deactivation.
-	 *
-	 * @internal description
-	 */
-	public static function deactivate(): void {
-		// For complicated stuff, you might want to use Core\Deactivation class.
-
-		// For uninstall stuff, use the root `uninstall.php` file instead.
 	}
 }

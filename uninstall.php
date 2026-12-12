@@ -57,7 +57,7 @@ function uninstall(): void {
 function delete_options(): void {
 	$options = [
 		// Add more options as needed.
-		PLUGIN_PREFIX . 'version', // Set by Main::activate().
+		PLUGIN_PREFIX . 'version', // Set by Core\PluginSetup::activate().
 	];
 
 	foreach ( $options as $option ) {

@@ -10,7 +10,7 @@ declare( strict_types = 1 );
 namespace rtCamp\Plugin_Skeleton_D\Tests\Integration\Modules\Example;
 
 use PHPUnit\Framework\Attributes\CoversClass;
-use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\Abstract_Taxonomy;
+use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\AbstractTaxonomy;
 use rtCamp\Plugin_Skeleton_D\Modules\Example\Example_Post_Type;
 use rtCamp\Plugin_Skeleton_D\Modules\Example\Example_Taxonomy;
 use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
@@ -19,7 +19,7 @@ use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
  * Class - Example_TaxonomyTest
  */
 #[CoversClass( Example_Taxonomy::class )]
-#[CoversClass( Abstract_Taxonomy::class )]
+#[CoversClass( AbstractTaxonomy::class )]
 class Example_TaxonomyTest extends TestCase {
 	/**
 	 * Test that register_hooks adds the init action for taxonomy registration.
