@@ -21,7 +21,6 @@ framework/
 ├── Contracts/
 │   └── Abstracts/
 │       ├── Abstract_Post_Type.php
-│       ├── Abstract_REST_Controller.php # AbstractRESTController with the plugin's route namespace.
 │       └── Abstract_Taxonomy.php
 │
 ├── AssetLoaderTrait.php # Trait for loading assets (scripts/styles/blocks).
