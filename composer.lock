@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7e077f2d08493b0e2271c0f42c5665cf",
+    "content-hash": "8239d3b08760684c452901b3e560f981",
     "packages": [
         {
             "name": "rtcamp/wp-primitives",
@@ -288,16 +288,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -339,9 +339,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -463,16 +463,16 @@
         },
         {
             "name": "php-stubs/wordpress-stubs",
-            "version": "v7.1.5",
+            "version": "v7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/wordpress-stubs.git",
-                "reference": "f1d0ac2584f434add83f976bc73f4d17a5267335"
+                "reference": "7fce0b4809fc0e286064a9c6cb995dcd6817fdaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/f1d0ac2584f434add83f976bc73f4d17a5267335",
-                "reference": "f1d0ac2584f434add83f976bc73f4d17a5267335",
+                "url": "https://api.github.com/repos/php-stubs/wordpress-stubs/zipball/7fce0b4809fc0e286064a9c6cb995dcd6817fdaa",
+                "reference": "7fce0b4809fc0e286064a9c6cb995dcd6817fdaa",
                 "shasum": ""
             },
             "conflict": {
@@ -510,22 +510,22 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/wordpress-stubs/issues",
-                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v7.1.5"
+                "source": "https://github.com/php-stubs/wordpress-stubs/tree/v7.2.0"
             },
-            "time": "2026-11-28T15:20:11+00:00"
+            "time": "2026-12-08T18:51:28+00:00"
         },
         {
             "name": "php-stubs/wp-cli-stubs",
-            "version": "v2.12.0.1",
+            "version": "v3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-stubs/wp-cli-stubs.git",
-                "reference": "335d4890308f9fbb3427c56412d30f157d21f697"
+                "reference": "8e7d3b245dff268935772a64a269c0a47c853801"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-stubs/wp-cli-stubs/zipball/335d4890308f9fbb3427c56412d30f157d21f697",
-                "reference": "335d4890308f9fbb3427c56412d30f157d21f697",
+                "url": "https://api.github.com/repos/php-stubs/wp-cli-stubs/zipball/8e7d3b245dff268935772a64a269c0a47c853801",
+                "reference": "8e7d3b245dff268935772a64a269c0a47c853801",
                 "shasum": ""
             },
             "require": {
@@ -533,7 +533,7 @@
             },
             "require-dev": {
                 "php": "~7.3 || ~8.0",
-                "php-stubs/generator": "^0.8.0"
+                "php-stubs/generator": "^0.9.0"
             },
             "suggest": {
                 "symfony/polyfill-php73": "Symfony polyfill backporting some PHP 7.3+ features to lower PHP versions",
@@ -554,9 +554,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-stubs/wp-cli-stubs/issues",
-                "source": "https://github.com/php-stubs/wp-cli-stubs/tree/v2.12.0.1"
+                "source": "https://github.com/php-stubs/wp-cli-stubs/tree/v3.0.0"
             },
-            "time": "2026-05-26T12:27:53+00:00"
+            "time": "2026-12-01T17:20:51+00:00"
         },
         {
             "name": "phpcompatibility/php-compatibility",
@@ -1173,28 +1173,28 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.7",
+            "version": "2.1.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "23501e313a071323b92c8d101cb318af423d07d6"
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/23501e313a071323b92c8d101cb318af423d07d6",
-                "reference": "23501e313a071323b92c8d101cb318af423d07d6",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/86f22d8de00a3b8ce9e9b8a263679d454376fafc",
+                "reference": "86f22d8de00a3b8ce9e9b8a263679d454376fafc",
                 "shasum": ""
             },
             "require": {
                 "phar-io/version": "^3.2",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.6"
+                "phpstan/phpstan": "^2.4.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<7.0"
             },
             "require-dev": {
-                "nikic/php-parser": "^5",
+                "nikic/php-parser": "^5.9",
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-strict-rules": "^2.0",
@@ -1225,9 +1225,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.7"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.11"
             },
-            "time": "2026-12-03T11:58:11+00:00"
+            "time": "2026-12-11T07:42:07+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -3193,16 +3193,16 @@
         },
         {
             "name": "wp-phpunit/wp-phpunit",
-            "version": "7.1.5",
+            "version": "7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-phpunit/wp-phpunit.git",
-                "reference": "797edc710afc958854852d859c93d9aa1de6447d"
+                "reference": "391d67af3d37b20a9682636f6f7ac598a0b43a7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-phpunit/wp-phpunit/zipball/797edc710afc958854852d859c93d9aa1de6447d",
-                "reference": "797edc710afc958854852d859c93d9aa1de6447d",
+                "url": "https://api.github.com/repos/wp-phpunit/wp-phpunit/zipball/391d67af3d37b20a9682636f6f7ac598a0b43a7f",
+                "reference": "391d67af3d37b20a9682636f6f7ac598a0b43a7f",
                 "shasum": ""
             },
             "type": "library",
@@ -3237,7 +3237,7 @@
                 "issues": "https://github.com/wp-phpunit/issues",
                 "source": "https://github.com/wp-phpunit/wp-phpunit"
             },
-            "time": "2026-08-20T00:59:59+00:00"
+            "time": "2026-12-08T23:01:31+00:00"
         },
         {
             "name": "yoast/phpunit-polyfills",
@@ -3303,14 +3303,7 @@
             "time": "2025-02-09T18:58:54+00:00"
         }
     ],
-    "aliases": [
-        {
-            "package": "php-stubs/wordpress-stubs",
-            "version": "7.1.5.0",
-            "alias": "6.9.4",
-            "alias_normalized": "6.9.4.0"
-        }
-    ],
+    "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {},
     "prefer-stable": true,

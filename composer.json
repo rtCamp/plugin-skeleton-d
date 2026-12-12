@@ -53,8 +53,7 @@
 	},
 	"require-dev": {
 		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
-		"php-stubs/wordpress-stubs": "7.1.5 as 6.9.4",
-		"php-stubs/wp-cli-stubs": "^2.12",
+		"php-stubs/wp-cli-stubs": "^3.0.0",
 		"phpstan/extension-installer": "^1.4",
 		"phpstan/phpstan": "^2.3.5",
 		"phpstan/phpstan-deprecation-rules": "^2.0.7",
@@ -62,7 +61,7 @@
 		"phpunit/phpunit": "^11.5",
 		"rtcamp/coding-standards-d": "^0.2.0",
 		"szepeviktor/phpstan-wordpress": "^2.0.5",
-		"wp-phpunit/wp-phpunit": "^7.1",
+		"wp-phpunit/wp-phpunit": "^7.2",
 		"yoast/phpunit-polyfills": "^4.0"
 	},
 	"scripts": {
