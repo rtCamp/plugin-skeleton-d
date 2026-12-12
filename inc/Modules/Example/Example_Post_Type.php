@@ -9,12 +9,12 @@ declare( strict_types = 1 );
 
 namespace rtCamp\Plugin_Skeleton_D\Modules\Example;
 
-use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\Abstract_Post_Type;
+use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\AbstractPostType;
 
 /**
  * Class - Example_Post_Type
  */
-final class Example_Post_Type extends Abstract_Post_Type {
+final class Example_Post_Type extends AbstractPostType {
 	/**
 	 * {@inheritDoc}
 	 */

@@ -20,8 +20,8 @@ framework/
 │
 ├── Contracts/
 │   └── Abstracts/
-│       ├── Abstract_Post_Type.php
-│       └── Abstract_Taxonomy.php
+│       ├── AbstractPostType.php
+│       └── AbstractTaxonomy.php
 │
 ├── AssetLoaderTrait.php # Trait for loading assets (scripts/styles/blocks).
 ├── AutoloaderTrait.php  # Trait for Composer autoloader.
