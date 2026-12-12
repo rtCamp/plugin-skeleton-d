@@ -14,9 +14,9 @@ namespace rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts;
 use rtCamp\Plugin_Skeleton_D\Vendor\rtCamp\WPPrimitives\Contracts\Interfaces\Registrable;
 
 /**
- * Class - Abstract_Post_Type
+ * Class - AbstractPostType
  */
-abstract class Abstract_Post_Type implements Registrable {
+abstract class AbstractPostType implements Registrable {
 	/**
 	 * Get slug of post type.
 	 *

@@ -11,7 +11,6 @@ namespace rtCamp\Plugin_Skeleton_D\Tests\Integration\Modules\Example;
 
 use PHPUnit\Framework\Attributes\CoversClass;
 use WP_REST_Request;
-use rtCamp\Plugin_Skeleton_D\Framework\Contracts\Abstracts\Abstract_REST_Controller;
 use rtCamp\Plugin_Skeleton_D\Modules\Example\Example_REST_Controller;
 use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
 
@@ -19,17 +18,12 @@ use rtCamp\Plugin_Skeleton_D\Tests\TestCase;
  * Class - Example_REST_ControllerTest
  */
 #[CoversClass( Example_REST_Controller::class )]
-#[CoversClass( Abstract_REST_Controller::class )]
 class Example_REST_ControllerTest extends TestCase {
 	/**
-	 * Test that register_hooks adds the rest_api_init action.
+	 * Test that the route is registered under the plugin's namespace.
 	 */
-	public function test_register_hooks_adds_rest_api_init_action(): void {
-		$controller = new Example_REST_Controller();
-
-		$controller->register_hooks();
-
-		$this->assertNotFalse( \has_action( 'rest_api_init', [ $controller, 'register_routes' ] ) );
+	public function test_route_is_registered_under_plugin_namespace(): void {
+		$this->assertArrayHasKey( '/plugin-skeleton-d/v1/examples', rest_get_server()->get_routes() );
 	}
 
 	/**
