@@ -49,7 +49,7 @@
 	],
 	"require": {
 		"php": "^8.2",
-		"rtcamp/wp-primitives": "^2.1"
+		"rtcamp/wp-primitives": "^2.2"
 	},
 	"require-dev": {
 		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
